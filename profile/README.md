@@ -15,8 +15,8 @@
 
 | Repo | Description |
 |------|-------------|
-| [**midl-frontend**](https://github.com/midl-ai/midl-frontend) | Next.js AI chat terminal with 27 tools, generative UI, and voice mode |
-| [**midl-mcp-server**](https://github.com/midl-ai/midl-mcp-server) | MCP server for Claude Desktop & Cursor with dual transport support |
+| [**midl-frontend**](https://github.com/midl-ai/frontend) | Next.js AI chat terminal with 27 tools, generative UI, and voice mode |
+| [**midl-mcp-server**](https://github.com/midl-ai/mcp-server) | MCP server for Claude Desktop & Cursor with dual transport support |
 
 ## Features
 
